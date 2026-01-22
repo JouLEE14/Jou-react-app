@@ -157,12 +157,30 @@
 
 // $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$      LocalStorage   $$$$$$$$$$$$$$$$$$$$$$$$$$$
 
-import CounterWithLocalStorage from "./components/CounterWithLocalStorage";
+// import CounterWithLocalStorage from "./components/CounterWithLocalStorage";
+// function App() {
+//   return (
+//     <div>
+//       <CounterWithLocalStorage />
+//     </div>
+//   );
+// }
+// export default App;
+
+
+
+
+// $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$      StateVsStorageCounter   $$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+import StateVsStorageCounter from "./components/StateVsStorageCounter";
 function App() {
-  return (
-    <div>
-      <CounterWithLocalStorage />
-    </div>
-  );
+return (
+<div>
+<h2 style={{ textAlign: "center", marginTop: "1rem" }}>
+React State vs localStorage Counter
+</h2>
+<StateVsStorageCounter />
+</div>
+);
 }
 export default App;
